@@ -1,0 +1,6 @@
+{
+  "name": "CAKÉ — The Cake Experience",
+  "description": "Artisanal luxury cake atelier crafting bespoke Belgian chocolate, vanilla, and floral celebration cakes made fresh daily.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
